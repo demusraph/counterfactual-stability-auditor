@@ -1,0 +1,16 @@
+[project]
+name = "counterfactual-stability-auditor"
+version = "0.1.0"
+description = "Automated stability evaluation and manifold constraint validation for ML counterfactual recourse explanations."
+dependencies = [
+    "fastapi>=0.100.0",
+    "pydantic>=2.0.0",
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "pandas>=2.0.0",
+    "uvicorn>=0.23.0"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
